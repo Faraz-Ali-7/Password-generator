@@ -1,0 +1,68 @@
+body{
+    margin:0;
+    padding: 0;
+    background-color: antiquewhite;
+    align-items: center;
+    height: 100vh;
+    align-content: center;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.green-text{
+    color:rgb(62, 206, 62);
+}
+
+h4{
+    color: rgb(160, 160, 160);
+    font-weight: 200;
+    margin:0;
+    margin-top: 10px;
+}
+h2{
+    margin: 0;
+}
+
+p:hover{
+    cursor: pointer;
+}
+.card{
+    background: rgb(3, 41, 66);
+    border: 4px solid white;
+    border-radius: 20px;
+    width: 400px;
+    height: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 0px 50px 0px 50px;
+}
+
+.pass-wrapper{
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid grey;
+    width: 100%;
+}
+
+.password-label{
+    width: 190px;
+    padding: 10px 0px 10px 0px;
+    background: rgb(5, 60, 97);
+    color: rgb(62, 206, 62);
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.btn{
+    height: 40px;
+    padding: 0px 10px 0px 10px;
+    border-radius: 5px;
+    border:none;
+    background:rgb(62, 206, 62);
+    color: white ;
+    margin: 50px 10px 20px 0px;
+}
